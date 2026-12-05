@@ -1,0 +1,4 @@
+1001|1|Israt Jahan Suma|01700000001|suma@example.com|CSE|student|1234
+1002|1|Tamanna Jahan|01700000002|tamanna@example.com|CSE|student2|1234
+1003|1|Farha Ulfat Runa|01700000003|runa@example.com|CSE|student3|1234
+2001|2|Demo Teacher|01800000001|teacher@example.com|CSE|teacher|1234

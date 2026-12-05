@@ -1,0 +1,6 @@
+Computer Fundamentals|P. K. Sinha|Computer Science|Rack 101|A1|5
+Clean Code|Robert C. Martin|Programming|Rack 101|A2|4
+Nondito Noroke|Humayun Ahmed|Fiction|Rack 102|B1|6
+Programming in ANSI C|E. Balagurusamy|Programming|Rack 101|A3|8
+Gitanjali|Rabindranath Tagore|Literature|Rack 103|C1|4
+Himu|Humayun Ahmed|Fiction|Rack 102|B2|5
